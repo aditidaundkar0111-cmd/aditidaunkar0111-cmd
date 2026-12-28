@@ -1,102 +1,121 @@
 <div align="center">
 
-<img src="profile-banner.png" width="100%" alt="Aditi Daundkar - Developer Banner">
+  <img src="./profile-banner.png" width="100%" alt="Aditi Daundkar - Developer Banner">
+
+  <br>
+
+  <h1>Hi, I'm Aditi Daundkar! 👋</h1>
+
+  <h3>💻 Computer Science (AI) Student | Aspiring Software Developer</h3>
+
+  <p><i>Building, learning and creating solutions through code.</i></p>
+
+  <a href="https://www.linkedin.com/in/aditi-daundkar06">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+
+  <a href="https://github.com/aditidaunkar0111-cmd">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
 
 </div>
 
-<br>
-# Hi, I'm Aditi Daundkar! 👋
-
-### Computer Science (AI) Student | Aspiring Software Developer
-
-🎓 Pursuing Computer Science (Artificial Intelligence) at Vishwakarma Institute of Technology, Pune.
-
-💻 Interested in Software Development, Artificial Intelligence, Backend Development and Problem Solving.
-
-🚀 Building projects, exploring new technologies and continuously improving my development skills.
-
 ---
 
-### 👩‍💻 About Me
+## 👩‍💻 About Me
 
-- 🎓 Computer Science (AI) Student — VIT Pune '29
-- 💡 Interested in building practical, real-world applications.
-- 🧠 Learning Data Structures and Algorithms using C++.
+🎓 Pursuing Computer Science (Artificial Intelligence) at **Vishwakarma Institute of Technology, Pune.**
+
+- 💡 Interested in Software Development, Artificial Intelligence and Backend Development.
+- 🧠 Currently strengthening my Data Structures and Algorithms skills using C++.
 - 🌱 Exploring Python, Backend Development and AI/ML.
 - 🏆 Participated in hackathons and collaborative development projects.
-- 🎯 Working towards becoming a skilled Software Developer.
+- 🚀 Enjoy building practical applications that solve real-world problems.
+- 🎯 Working towards becoming a skilled Software Engineer.
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-**Programming Languages**
+### 💻 Programming Languages
 
-- Python
-- C
-- C++
-- JavaScript
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js" height=40/>
+</p>
 
-**Web Development**
+### 🌐 Web Development
 
-- HTML
-- CSS
-- Flask
-- FastAPI
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,flask,fastapi" height=40/>
+</p>
 
-**Databases**
+### 🗄️ Databases
 
-- SQLite
-- MySQL
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlite,mysql" height=40/>
+</p>
 
-**Tools & Technologies**
+### ⚙️ Tools & Technologies
 
-- Git & GitHub
-- VS Code
-- REST APIs
-- SQLAlchemy
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height=40/>
+</p>
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-#### 🩸 BloodLink
-An AI-powered emergency blood donor finder platform that helps patients connect with nearby verified blood donors.
+### 🩸 BloodLink
 
-**Tech:** Python, Flask, SQLite, HTML, CSS, JavaScript
+**AI-Powered Emergency Blood Donor Finder**
 
-#### 🏥 Emergency Hospital Queue Management System
-A C++ and OOP-based hospital management system featuring priority-based patient management, doctor assignment and treatment tracking.
+An emergency blood donor platform designed to connect patients with nearby verified blood donors during critical situations.
 
-**Tech:** C++, SQLite, HTML, CSS
+**Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript.
 
-#### 🎓 CampusMind AI
+### 🏥 Emergency Hospital Queue Management System
+
+A C++ and OOP-based hospital management system featuring priority-based patient management, doctor assignment, treatment tracking and a web interface.
+
+**Technologies:** C++, SQLite, HTML, CSS.
+
+### 🎓 CampusMind AI
+
 Contributed to the backend recommendation and collaboration features of an AI-powered student collaboration platform.
 
-**Focus:** Recommendation Systems, Matching Algorithms, Python, FastAPI, SQLite
+**Focus:** Recommendation Systems, Matching Algorithms, Python, FastAPI, SQLite.
 
-#### 🔍 Lost and Found Website
-A web application that helps users report and discover lost and found items through a centralized platform.
+### 🔍 Lost and Found Website
 
-**Tech:** Python, Flask, HTML, CSS, SQLite
+A web-based platform that helps users report and discover lost and found items through a centralized system.
+
+**Technologies:** Python, Flask, HTML, CSS, SQLite.
 
 ---
 
-### 📚 Currently Learning
+## 📚 Currently Learning
 
 - Data Structures and Algorithms (C++)
 - Advanced Python
 - Backend Development
 - Artificial Intelligence and Machine Learning
 - Database Management Systems
+- Software Development Best Practices
 
 ---
 
-### 🤝 Connect With Me
+## 🎯 My Goals
 
-- LinkedIn:
-- GitHub:
+- Strengthen problem-solving and programming skills.
+- Build meaningful real-world projects.
+- Explore AI and Machine Learning applications.
+- Contribute to open-source projects.
+- Prepare for software development internships.
 
 ---
 
-⭐ *Learning, building, experimenting and growing one project at a time.*# aditidaunkar0111-cmd
+<div align="center">
+
+  ### ⭐ Learning, Building, Experimenting & Growing One Project at a Time.
+
+  **Thanks for visiting my profile! 💜**
