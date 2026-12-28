@@ -1,3 +1,10 @@
+<div align="center">
+
+<img src="profile-banner.png" width="100%" alt="Aditi Daundkar - Developer Banner">
+
+</div>
+
+<br>
 # Hi, I'm Aditi Daundkar! 👋
 
 ### Computer Science (AI) Student | Aspiring Software Developer
